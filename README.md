@@ -55,7 +55,7 @@ Download `UNDERTALE_Battle_Engine_V5_Plus.sb3` from [GitHub Releases](https://gi
 Credits from the original V5 are kept here.
 
 - UNDERTALE and other assets: Toby Fox
-- Battle engine: Aboabk
+- Battle engine: [Aboabk](https://scratch.mit.edu/projects/1387067670/) 
 - Bone sprites: kanriku
 - Camera movement: sati328
 - Platforms: MDMikan-v-

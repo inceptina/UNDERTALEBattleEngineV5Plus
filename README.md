@@ -25,7 +25,7 @@ V5+で追加した変数、メッセージ、カスタムブロックには `[+]
 初代V5のクレジットを引き継いでいます。
 
 - UNDERTALE・その他素材: Toby Fox
-- 戦闘エンジン: Aboabk
+- 戦闘エンジン: [Aboabk](https://scratch.mit.edu/projects/1387067670/) 
 - 骨スプライト: kanriku
 - カメラ移動: sati328
 - 足場: MDMikan-v-
